@@ -1,0 +1,136 @@
+@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Prata&display=swap");
+
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-deep: #060915;
+  --bg-soft: #10182f;
+  --text-main: #fff5f4;
+  --text-soft: rgba(255, 245, 244, 0.82);
+  --accent-gold: #ffd873;
+  --accent-rose: #ff91b2;
+  --panel-bg: rgba(11, 17, 36, 0.48);
+  --panel-border: rgba(255, 255, 255, 0.14);
+  --panel-shadow: 0 28px 70px rgba(0, 0, 0, 0.28);
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Be Vietnam Pro", sans-serif;
+  color: var(--text-main);
+  background:
+    radial-gradient(circle at top, rgba(45, 77, 134, 0.4), transparent 35%),
+    linear-gradient(180deg, #0b1227 0%, var(--bg-deep) 100%);
+  overflow: hidden;
+}
+
+.container {
+  display: none;
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: flex-end;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hero-copy {
+  position: fixed;
+  top: 1.25rem;
+  left: 1.25rem;
+  z-index: 20;
+  width: min(24rem, calc(100vw - 2.5rem));
+}
+
+.hero-tag {
+  margin-bottom: 0.7rem;
+  color: var(--accent-gold);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.hero-panel {
+  border: 1px solid var(--panel-border);
+  border-radius: 1.3rem;
+  padding: 1rem 1.05rem;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.03)),
+    var(--panel-bg);
+  box-shadow: var(--panel-shadow);
+  backdrop-filter: blur(16px);
+}
+
+.hero-title {
+  font-family: "Prata", serif;
+  font-size: clamp(1.9rem, 3.2vw, 2.7rem);
+  line-height: 1.15;
+  max-width: 9ch;
+  text-wrap: balance;
+}
+
+.hero-description {
+  margin-top: 0.85rem;
+  max-width: 100%;
+  color: var(--text-soft);
+  font-size: 0.96rem;
+  line-height: 1.7;
+}
+
+.hero-signature {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-top: 0.9rem;
+  color: rgba(255, 245, 244, 0.94);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.hero-signature::before {
+  content: "";
+  width: 2.2rem;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255, 216, 115, 0.92));
+}
+
+@media (max-width: 960px) {
+  .hero-copy {
+    width: min(22rem, calc(100vw - 2rem));
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-copy {
+    top: 0.85rem;
+    left: 0.85rem;
+    width: min(18rem, calc(100vw - 1.2rem));
+  }
+
+  .hero-panel {
+    padding: 0.9rem;
+    border-radius: 1.1rem;
+  }
+
+  .hero-title {
+    max-width: 9ch;
+    font-size: clamp(1.45rem, 8vw, 2rem);
+  }
+
+  .hero-description,
+  .hero-signature {
+    font-size: 0.82rem;
+  }
+}

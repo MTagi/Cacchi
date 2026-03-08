@@ -1,0 +1,49 @@
+.glowing-text-container {
+  position: fixed;
+  z-index: 10;
+  left: 50%;
+  top: 1.4rem;
+  transform: translateX(-50%);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.22em;
+  width: min(90vw, 48rem);
+  text-align: center;
+  font-family: "Prata", serif;
+  font-size: clamp(2.4rem, 7vw, 5.8rem);
+  line-height: 1;
+}
+
+.glowing-text-container > span {
+  user-select: none;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  animation: glow 2s ease-in-out infinite;
+}
+
+@keyframes glow {
+  0%,
+  100% {
+    color: #fff7ef;
+    text-shadow: 0 0 14px rgba(255, 165, 193, 0.75), 0 0 45px rgba(255, 125, 173, 0.5),
+      0 0 90px rgba(255, 98, 163, 0.35);
+  }
+
+  10%,
+  90% {
+    color: rgba(255, 247, 239, 0.18);
+    text-shadow: none;
+  }
+}
+
+.glowing-text-container > span:nth-child(2) {
+  animation-delay: 0.25s;
+}
+
+@media (max-width: 640px) {
+  .glowing-text-container {
+    top: 1rem;
+    font-size: clamp(1.8rem, 8vw, 3rem);
+  }
+}
