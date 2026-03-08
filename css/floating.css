@@ -27,6 +27,25 @@
   animation-name: move;
 }
 
+@media (max-width: 640px) {
+  .animation-container {
+    top: 22vh;
+    bottom: 26vh;
+  }
+
+  .animation-container span {
+    opacity: 0.65;
+    font-size: 12px !important;
+    text-shadow: 0 0 8px rgba(255, 132, 175, 0.2);
+  }
+}
+
+@media (max-width: 420px) {
+  .animation-container {
+    display: none;
+  }
+}
+
 @keyframes move {
   0% {
     opacity: 0;

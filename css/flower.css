@@ -1111,3 +1111,35 @@
 .not-loaded * {
   animation-play-state: paused !important;
 }
+
+@media (max-width: 640px) {
+  .night {
+    background-image: radial-gradient(ellipse at top, transparent 8%, var(--dark-color)),
+      radial-gradient(ellipse at bottom, var(--dark-color), rgba(145, 233, 255, 0.16)),
+      repeating-linear-gradient(220deg, black 0px, black 19px, transparent 19px, transparent 22px),
+      repeating-linear-gradient(189deg, black 0px, black 19px, transparent 19px, transparent 22px),
+      repeating-linear-gradient(148deg, black 0px, black 19px, transparent 19px, transparent 22px),
+      linear-gradient(90deg, #00fffa, #f0f0f0);
+  }
+
+  .flower-container {
+    left: 56%;
+    bottom: -2.5rem;
+  }
+
+  .flowers {
+    transform: scale(0.56);
+    transform-origin: bottom center;
+  }
+}
+
+@media (max-width: 420px) {
+  .flower-container {
+    left: 58%;
+    bottom: -3.5rem;
+  }
+
+  .flowers {
+    transform: scale(0.48);
+  }
+}

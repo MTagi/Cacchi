@@ -293,20 +293,114 @@ ul li .audio-duration {
     top: auto;
     right: auto;
     left: 50%;
-    bottom: 0.75rem;
+    bottom: max(0.6rem, env(safe-area-inset-bottom));
     transform: translateX(-50%);
+    width: min(22rem, calc(100vw - 1rem));
   }
 
   .wrapper {
-    width: min(320px, calc(100vw - 1rem));
-    padding: 14px 16px;
+    width: 100%;
+    padding: 12px 14px 14px;
+    border-radius: 18px;
   }
 
   .img-area {
-    height: 180px;
+    height: 138px;
+    margin-top: 10px;
+  }
+
+  .top-bar span {
+    font-size: 14px;
+  }
+
+  .song-details {
+    margin: 14px 0;
+  }
+
+  .song-details .name {
+    font-size: 16px;
+  }
+
+  .song-details .artist,
+  .timer span,
+  ul li .audio-duration {
+    font-size: 12px;
   }
 
   .controls {
-    margin-top: 28px;
+    margin: 18px 0 0;
+  }
+
+  .controls i {
+    font-size: 18px;
+  }
+
+  .controls i:nth-child(2),
+  .controls i:nth-child(4) {
+    font-size: 21px;
+  }
+
+  .controls .play-pause {
+    height: 40px;
+    width: 40px;
+  }
+
+  .play-pause::before {
+    height: 36px;
+    width: 36px;
+  }
+
+  .music-list {
+    padding: 12px;
+    border-radius: 16px 16px 0 0;
+  }
+
+  .music-list ul {
+    max-height: 170px;
+  }
+
+  .music-list .header .row,
+  .music-list ul li .row span {
+    font-size: 13px;
+  }
+
+  .music-list ul li .row p {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 420px) {
+  .music-container {
+    width: calc(100vw - 0.75rem);
+  }
+
+  .wrapper {
+    padding: 10px 12px 12px;
+    border-radius: 16px;
+  }
+
+  .img-area {
+    height: 118px;
+    border-radius: 12px;
+  }
+
+  .top-bar i {
+    font-size: 20px;
+  }
+
+  .top-bar span {
+    font-size: 13px;
+  }
+
+  .song-details .name {
+    font-size: 15px;
+  }
+
+  .song-details .artist {
+    font-size: 11px;
+  }
+
+  .controls {
+    margin-top: 14px;
   }
 }

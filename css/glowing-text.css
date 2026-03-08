@@ -43,7 +43,28 @@
 
 @media (max-width: 640px) {
   .glowing-text-container {
-    top: 1rem;
-    font-size: clamp(1.8rem, 8vw, 3rem);
+    top: calc(env(safe-area-inset-top) + 5.4rem);
+    left: auto;
+    right: 0.75rem;
+    transform: none;
+    justify-content: flex-end;
+    width: min(12rem, 52vw);
+    font-size: clamp(1.4rem, 6.5vw, 2.2rem);
+    line-height: 0.92;
+    opacity: 0.22;
+    text-align: right;
+    pointer-events: none;
+  }
+
+  .glowing-text-container > span {
+    letter-spacing: 0.04em;
+  }
+}
+
+@media (max-width: 420px) {
+  .glowing-text-container {
+    top: calc(env(safe-area-inset-top) + 4.9rem);
+    width: min(10rem, 48vw);
+    font-size: clamp(1.12rem, 6vw, 1.7rem);
   }
 }
